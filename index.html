@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partner Search POC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .min-sidebar-width {
+            min-width: 300px;
+            width: 25%;
+        }
+    </style>
+</head>
+<body class="bg-[#f3f3f3]">
+    <div class="min-h-screen flex">
+        <!-- Left Sidebar -->
+        <div class="min-sidebar-width p-4 border-r border-gray-200">
+            <div class="bg-white rounded-lg shadow p-4">
+                <div class="border-b border-gray-200 pb-3 mb-4">
+                    <h2 class="text-base font-semibold text-[#16325c]">Search Peers</h2>
+                </div>
+                
+                <!-- Search Controls -->
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-[#3e3e3c] mb-1">Name</label>
+                        <input type="text" 
+                               placeholder="Enter name" 
+                               class="w-full p-2 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        >
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-[#3e3e3c] mb-1">Focus Area</label>
+                        <select class="w-full p-2 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            <option value="">Select Focus Area</option>
+                            <option selected>Sales Strategy</option>
+                            <option>Account Management</option>
+                            <option>Business Development</option>
+                            <option>Sales Operations</option>
+                            <option>Channel Sales</option>
+                            <option>Inside Sales</option>
+                            <option>Field Sales</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-[#3e3e3c] mb-1">Collaboration Type</label>
+                        <select class="w-full p-2 border border-gray-300 rounded">
+                            <option value="">Any Collaboration Type</option>
+                            <option>Mentoring</option>
+                            <option>Project Collaboration</option>
+                            <option>Knowledge Sharing</option>
+                            <option>Peer Review</option>
+                            <option>Workshop Facilitation</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="flex-1 p-4">
+            <div class="space-y-6">
+                <!-- Results Header -->
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="text-[#16325c] font-medium">Results for <span class="font-semibold text-blue-600">Sales Strategy</span></h2>
+                    <p class="text-sm text-[#3e3e3c]">5 peers found</p>
+                </div>
+
+                <!-- Layout 1: Current Expanded Layout -->
+                <div class="bg-white rounded-lg shadow-sm p-3">
+                    <div class="flex items-start gap-4">
+                        <div class="min-w-[200px]">
+                            <h3 class="text-base font-semibold text-[#16325c]">John Smith</h3>
+                            <p class="text-sm text-[#3e3e3c]">Senior Sales Advisor • Western Sales Practice</p>
+                            <p class="text-sm text-[#3e3e3c]">San Francisco, CA</p>
+                            <div class="mt-1">
+                                <a href="mailto:john.smith@example.com" class="text-sm text-blue-600 hover:underline block">john.smith@example.com</a>
+                                <a href="tel:+14155550123" class="text-sm text-blue-600 hover:underline block">(415) 555-0123</a>
+                            </div>
+                        </div>
+
+                        <div class="flex-1 space-y-2">
+                            <div class="bg-blue-50 border border-blue-200 rounded p-2">
+                                <p class="font-medium text-blue-800 text-sm mb-1">Sales Strategy</p>
+                                <div class="flex flex-wrap gap-1">
+                                    <span class="bg-blue-100 text-blue-800 text-xs px-2 py-0.5 rounded">Mentoring</span>
+                                    <span class="bg-blue-100 text-blue-800 text-xs px-2 py-0.5 rounded">Knowledge Sharing</span>
+                                </div>
+                            </div>
+                            <div class="border border-gray-200 rounded p-2">
+                                <p class="font-medium text-[#16325c] text-sm mb-1">Account Management</p>
+                                <div class="flex flex-wrap gap-1">
+                                    <span class="bg-gray-100 text-gray-800 text-xs px-2 py-0.5 rounded">Project Collaboration</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layout 2: Table-like Layout -->
+                <div class="bg-white rounded-lg shadow-sm p-3">
+                    <div class="grid grid-cols-[1fr,auto] gap-8">
+                        <div class="flex gap-4 items-center">
+                            <div>
+                                <h3 class="text-base font-semibold text-[#16325c]">Sarah Johnson</h3>
+                                <p class="text-sm text-[#3e3e3c]">Sales Operations Director • Eastern Sales Practice</p>
+                                <p class="text-sm text-[#3e3e3c]">New York, NY</p>
+                                <a href="mailto:sarah.j@example.com" class="text-sm text-blue-600 hover:underline">sarah.j@example.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 min-w-[400px]">
+                            <div class="px-4 py-2 bg-blue-50 border border-blue-200 rounded text-center flex-1">
+                                <p class="font-medium text-blue-800 text-sm">Sales Strategy</p>
+                                <p class="text-xs text-blue-600 mt-1">Mentoring, Workshop Facilitation</p>
+                            </div>
+                            <div class="px-4 py-2 border border-gray-200 rounded text-center flex-1">
+                                <p class="font-medium text-[#16325c] text-sm">Business Development</p>
+                                <p class="text-xs text-gray-600 mt-1">Project Collaboration</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layout 3: Expandable Layout -->
+                <div class="bg-white rounded-lg shadow-sm p-3">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex-1">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h3 class="text-base font-semibold text-[#16325c]">Michael Chen</h3>
+                                    <p class="text-sm text-[#3e3e3c]">Technical Sales Lead • Pacific Practice</p>
+                                    <p class="text-sm text-[#3e3e3c]">Seattle, WA</p>
+                                    <a href="mailto:m.chen@example.com" class="text-sm text-blue-600 hover:underline">m.chen@example.com</a>
+                                </div>
+                                <div class="bg-blue-50 border border-blue-200 rounded px-3 py-2 min-w-[200px]">
+                                    <p class="font-medium text-blue-800 text-sm">Sales Strategy</p>
+                                    <p class="text-xs text-blue-600 mt-1">Knowledge Sharing, Peer Review</p>
+                                </div>
+                            </div>
+                            <button class="mt-2 text-sm text-blue-600 hover:underline">+ See all focus areas (3)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layout 4: Compact with Icons -->
+                <div class="bg-white rounded-lg shadow-sm p-3">
+                    <div class="flex items-center gap-6">
+                        <div class="flex-1">
+                            <div class="flex items-center gap-2 mb-1">
+                                <h3 class="text-base font-semibold text-[#16325c]">Alex Rivera</h3>
+                                <span class="text-sm text-[#3e3e3c]">•</span>
+                                <span class="text-sm text-[#3e3e3c]">Portland, OR</span>
+                                <a href="mailto:a.rivera@example.com" class="text-sm text-blue-600 hover:underline ml-2">
+                                    <svg class="w-4 h-4 inline" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                            <p class="text-sm text-[#3e3e3c] mb-2">Enterprise Sales Director • Northwest Practice</p>
+                            <div class="flex gap-2">
+                                <span class="inline-flex items-center bg-blue-50 text-blue-800 text-xs px-2 py-0.5 rounded border border-blue-200">
+                                    <strong class="mr-1">Sales Strategy:</strong> Mentoring, Facilitation
+                                </span>
+                                <span class="inline-flex items-center bg-gray-50 text-gray-800 text-xs px-2 py-0.5 rounded border border-gray-200">
+                                    <strong class="mr-1">Other Areas:</strong> Account Management, Field Sales
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layout 5: Card-Row Hybrid -->
+                <div class="bg-white rounded-lg shadow-sm p-3">
+                    <div class="flex gap-4">
+                        <div class="flex-1">
+                            <div class="flex justify-between border-b border-gray-100 pb-2 mb-2">
+                                <div>
+                                    <h3 class="text-base font-semibold text-[#16325c]">Emma Thompson</h3>
+                                    <p class="text-sm text-[#3e3e3c]">Sales Excellence Manager • Central Practice</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-sm text-[#3e3e3c]">Chicago, IL</p>
+                                    <a href="mailto:e.thompson@example.com" class="text-sm text-blue-600 hover:underline">e.thompson@example.com</a>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-2">
+                                <div class="bg-blue-50 rounded border border-blue-200 p-2">
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-medium text-blue-800 text-sm">Sales Strategy</span>
+                                        <span class="text-xs text-blue-600 px-1.5 py-0.5 bg-blue-100 rounded">3 types</span>
+                                    </div>
+                                    <p class="text-xs text-blue-600 mt-1">Mentoring, Knowledge Sharing, Peer Review</p>
+                                </div>
+                                <div class="rounded border border-gray-200 p-2">
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-medium text-[#16325c] text-sm">2 other areas</span>
+                                        <button class="text-xs text-blue-600 hover:underline">View all</button>
+                                    </div>
+                                    <p class="text-xs text-gray-600 mt-1">Inside Sales, Channel Sales</p>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLDS-Inspired Layouts -->
+                
+                <!-- Layout 6: SLDS Card-Table Hybrid -->
+                <div class="bg-white rounded-lg shadow-sm mt-6">
+                    <div class="border-b border-gray-200">
+                        <div class="flex items-center gap-4 p-3">
+                            <div class="flex-1">
+                                <div class="flex items-baseline gap-2">
+                                    <h3 class="text-[#16325c] font-semibold">David Wilson</h3>
+                                    <span class="text-sm text-[#3e3e3c]">Principal Solution Engineer</span>
+                                </div>
+                                <div class="flex gap-6 mt-1 text-sm">
+                                    <span class="text-[#3e3e3c]">Southwest Practice</span>
+                                    <span class="text-[#3e3e3c]">Austin, TX</span>
+                                    <a href="mailto:d.wilson@example.com" class="text-blue-600 hover:underline">d.wilson@example.com</a>
+                                </div>
+                            </div>
+                            <button class="px-3 py-1 text-sm text-blue-600 border border-blue-600 rounded hover:bg-blue-50">
+                                Contact
+                            </button>
+                        </div>
+                    </div>
+                    <div class="p-3">
+                        <table class="w-full text-sm">
+                            <tr>
+                                <td class="py-1.5 pr-4 align-top">
+                                    <span class="inline-flex items-center px-2 py-0.5 bg-blue-100 text-blue-800 rounded text-xs font-medium">
+                                        Selected
+                                    </span>
+                                </td>
+                                <td class="py-1.5 pr-4 font-medium text-[#16325c] min-w-[120px]">Sales Strategy</td>
+                                <td class="py-1.5">
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="px-2 py-0.5 bg-blue-50 text-blue-800 rounded-full text-xs">Mentoring</span>
+                                        <span class="px-2 py-0.5 bg-blue-50 text-blue-800 rounded-full text-xs">Knowledge Sharing</span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-1.5 pr-4"></td>
+                                <td class="py-1.5 pr-4 font-medium text-[#16325c]">Field Sales</td>
+                                <td class="py-1.5">
+                                    <div class="flex flex-wrap gap-2">
+                                        <span class="px-2 py-0.5 bg-gray-50 text-gray-700 rounded-full text-xs">Project Collaboration</span>
+                                        <span class="px-2 py-0.5 bg-gray-50 text-gray-700 rounded-full text-xs">Workshop Facilitation</span>
+                                    </div>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Layout 7: SLDS Tile with Highlights -->
+                <div class="bg-white rounded-lg shadow-sm p-3 mt-6">
+                    <div class="flex gap-4">
+                        <div class="flex-1">
+                            <div class="flex items-start">
+                                <div class="flex-1">
+                                    <div class="flex items-center gap-3">
+                                        <h3 class="text-[#16325c] font-semibold">Maria Garcia</h3>
+                                        <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-green-100 text-green-800 text-xs">
+                                            Available Now
+                                        </span>
+                                    </div>
+                                    <p class="text-sm text-[#3e3e3c] mt-1">Senior Account Executive • Northeast Practice</p>
+                                </div>
+                                <div class="text-right text-sm">
+                                    <p class="text-[#3e3e3c]">Boston, MA</p>
+                                    <a href="mailto:m.garcia@example.com" class="text-blue-600 hover:underline">m.garcia@example.com</a>
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <div class="inline-flex flex-col bg-blue-50 rounded-lg border border-blue-200 overflow-hidden">
+                                    <div class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium">Sales Strategy Expert</div>
+                                    <div class="px-3 py-2 flex gap-2">
+                                        <span class="px-2 py-0.5 bg-white text-blue-800 rounded text-xs">Mentoring</span>
+                                        <span class="px-2 py-0.5 bg-white text-blue-800 rounded text-xs">Peer Review</span>
+                                    </div>
+                                </div>
+                                <button class="ml-3 text-sm text-blue-600 hover:underline">
+                                    + 2 more areas of expertise
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layout 8: SLDS Workspace View -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden mt-6">
+                    <div class="flex">
+                        <div class="w-64 p-3 border-r border-gray-200">
+                            <h3 class="text-[#16325c] font-semibold">James Kim</h3>
+                            <p class="text-sm text-[#3e3e3c] mt-1">Solution Architect</p>
+                            <p class="text-sm text-[#3e3e3c]">Western Practice</p>
+                            <div class="mt-2">
+                                <a href="mailto:j.kim@example.com" class="text-sm text-blue-600 hover:underline block">j.kim@example.com</a>
+                                <a href="tel:+14155550123" class="text-sm text-blue-600 hover:underline block">+1 (415) 555-0123</a>
+                            </div>
+                        </div>
+                        <div class="flex-1 p-3 bg-gray-50">
+                            <div class="space-y-2">
+                                <div class="flex items-center gap-2 text-sm">
+                                    <span class="font-medium text-[#16325c] min-w-[120px]">Sales Strategy</span>
+                                    <span class="px-2 py-0.5 bg-blue-100 text-blue-800 rounded text-xs">Mentoring</span>
+                                    <span class="px-2 py-0.5 bg-blue-100 text-blue-800 rounded text-xs">Workshop Facilitation</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-sm">
+                                    <span class="font-medium text-[#16325c] min-w-[120px]">Inside Sales</span>
+                                    <span class="px-2 py-0.5 bg-gray-100 text-gray-700 rounded text-xs">Knowledge Sharing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layout 9: SLDS Action-Oriented -->
+                <div class="bg-white rounded-lg shadow-sm p-3 mt-6">
+                    <div class="flex items-center gap-4">
+                        <div class="flex-1">
+                            <div class="flex justify-between mb-2">
+                                <div>
+                                    <h3 class="text-[#16325c] font-semibold flex items-center gap-2">
+                                        Rachel Chen
+                                        <span class="text-sm font-normal text-[#3e3e3c]">• Chicago, IL</span>
+                                    </h3>
+                                    <p class="text-sm text-[#3e3e3c]">Enterprise Sales Director</p>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button class="px-3 py-1 text-sm border border-gray-300 rounded hover:bg-gray-50">Message</button>
+                                    <button class="px-3 py-1 text-sm bg-blue-600 text-white rounded hover:bg-blue-700">Schedule Meeting</button>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-center">
+                                <div class="flex items-center gap-2 px-3 py-1.5 bg-blue-50 rounded-full">
+                                    <span class="font-medium text-blue-800 text-sm">Sales Strategy:</span>
+                                    <span class="text-blue-600 text-sm">Mentoring, Project Collaboration</span>
+                                </div>
+                                <span class="text-sm text-[#3e3e3c]">+3 other focus areas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layout 10: SLDS Compact Detail -->
+                <div class="bg-white rounded-lg shadow-sm divide-y divide-gray-200 mt-6">
+                    <div class="p-3">
+                        <div class="flex justify-between items-baseline">
+                            <div class="flex items-baseline gap-3">
+                                <h3 class="text-[#16325c] font-semibold">Thomas Anderson</h3>
+                                <span class="text-sm text-[#3e3e3c]">Solutions Engineer</span>
+                                <span class="text-sm text-[#3e3e3c]">Seattle, WA</span>
+                            </div>
+                            <button class="text-sm text-blue-600 hover:underline">View Profile</button>
+                        </div>
+                    </div>
+                    <div class="px-3 py-2 bg-gradient-to-r from-blue-50 to-white">
+                        <div class="flex gap-6">
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-sm font-medium text-blue-800">Sales Strategy</span>
+                                <span class="text-sm text-blue-600">Workshop Facilitation</span>
+                            </div>
+                            <div class="flex items-baseline gap-2">
+                                <span class="text-sm font-medium text-[#16325c]">Also:</span>
+                                <span class="text-sm text-[#3e3e3c]">Account Management, Channel Sales</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Layout 11: SLDS Workspace View with Right Contact -->
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden mt-6">
+                    <div class="flex">
+                        <div class="w-48 p-3 border-r border-gray-200">
+                            <h3 class="text-[#16325c] font-semibold">Lisa Park</h3>
+                            <p class="text-sm text-[#3e3e3c] mt-1">Solution Architect</p>
+                            <p class="text-sm text-[#3e3e3c]">Eastern Practice</p>
+                        </div>
+                        <div class="flex-1 p-3 bg-gray-50 flex justify-between items-start">
+                            <div class="space-y-2">
+                                <div class="flex items-center gap-2 text-sm">
+                                    <span class="font-medium text-[#16325c] min-w-[120px]">Sales Strategy</span>
+                                    <span class="px-2 py-0.5 bg-blue-100 text-blue-800 rounded text-xs">Mentoring</span>
+                                    <span class="px-2 py-0.5 bg-blue-100 text-blue-800 rounded text-xs">Knowledge Sharing</span>
+                                </div>
+                                <div class="flex items-center gap-2 text-sm">
+                                    <span class="font-medium text-[#16325c] min-w-[120px]">Field Sales</span>
+                                    <span class="px-2 py-0.5 bg-gray-100 text-gray-700 rounded text-xs">Project Collaboration</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-2 pr-2">
+                                <a href="mailto:l.park@example.com" class="text-sm text-blue-600 hover:underline flex items-center gap-1">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                                    </svg>
+                                    l.park@example.com
+                                </a>
+                                <a href="tel:+12125550177" class="text-sm text-blue-600 hover:underline flex items-center gap-1">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                                    </svg>
+                                    (212) 555-0177
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

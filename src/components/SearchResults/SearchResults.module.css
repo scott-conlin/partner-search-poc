@@ -1,0 +1,67 @@
+.searchResults {
+  flex: 1;
+  padding: 1rem;
+  margin-left: 1rem;
+}
+
+.card {
+  background: var(--slds-c-card-color-background);
+  border-radius: 0.25rem;
+  box-shadow: 0 2px 2px 0 rgba(0,0,0,0.10);
+  margin-bottom: 1rem;
+}
+
+.cardBody {
+  padding: 1rem;
+}
+
+.advisorHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.advisorInfo h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #16325c;
+  margin: 0;
+}
+
+.advisorMeta {
+  color: #706e6b;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.contactInfo {
+  text-align: right;
+  font-size: 0.875rem;
+}
+
+.collaborationSection {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #dddbda;
+}
+
+.focusArea {
+  color: #16325c;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.collaborationTypes {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.collaborationType {
+  background-color: #f3f3f3;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  color: #3e3e3c;
+}

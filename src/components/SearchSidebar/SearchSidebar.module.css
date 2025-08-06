@@ -1,0 +1,54 @@
+.sidebar {
+  width: 25%;
+  min-width: 300px;
+  padding: 1rem;
+  height: 100vh;
+}
+
+.card {
+  background: var(--slds-c-card-color-background);
+  border-radius: 0.25rem;
+  box-shadow: 0 2px 2px 0 rgba(0,0,0,0.10);
+  padding: 1rem;
+}
+
+.cardHeader {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #dddbda;
+  margin-bottom: 0.75rem;
+}
+
+.cardTitle {
+  font-size: 1rem;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #16325c;
+}
+
+.formElement {
+  margin-bottom: 1rem;
+}
+
+.label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.75rem;
+  color: #3e3e3c;
+  text-transform: uppercase;
+  letter-spacing: 0.0625rem;
+}
+
+.input {
+  composes: slds-input from global;
+  width: 100%;
+}
+
+.select {
+  composes: slds-select from global;
+  width: 100%;
+}
+
+.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
